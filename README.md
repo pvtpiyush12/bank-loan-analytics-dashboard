@@ -40,7 +40,7 @@ An interactive Tableau dashboard was built on top of the cleaned dataset (`loan_
 - A monthly loan-funding trend line
 - A portfolio health (Good vs Bad loan) split, with filters for grade and loan purpose
 
-**Live dashboard:** _add your published Tableau Public link here_
+**Live dashboard:** [View on Tableau Public](https://public.tableau.com/views/BankLoanAnalyticsDashboard_17840105142950/Dashboard1?:language=en-US&publish=yes)
 
 ## How to Reproduce the Python/SQL Analysis
 ```bash
