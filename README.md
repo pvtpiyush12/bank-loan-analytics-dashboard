@@ -33,16 +33,14 @@ chart_*.png                          # exported visualizations
 - **High-risk segment**: loans with both DTI and interest rate in the top 25% have a **25.6% charge-off rate** — nearly double the portfolio average (15.3%)
 - **Credit Card and Home Improvement** loans carry the highest charge-off rates (~16.5%) among high-volume purposes — candidates for tighter underwriting
 
-## How to Build the Tableau Dashboard
-1. Open **Tableau Public** (free — download from [public.tableau.com](https://public.tableau.com)) or Tableau Desktop.
-2. **Connect** → Text File → select `loan_data_clean.csv`.
-3. Build 3 sheets, then combine into one dashboard:
-   - **Sheet 1 (KPI cards):** Drag `LoanAmount` (SUM), `TotalRepayment` (SUM), `InterestRate` (AVG), `DTI` (AVG) onto separate Text/Card views.
-   - **Sheet 2 (Bad Rate by Grade):** Columns = `Grade`, Rows = a calculated field `Bad Rate % = SUM(IF [LoanStatus]="Charged Off" THEN 1 ELSE 0 END) / COUNT([LoanID])`. Bar chart, color by Grade.
-   - **Sheet 3 (Monthly Funding Trend):** Columns = `IssueDate` (Month), Rows = SUM(`LoanAmount`). Line chart.
-   - **Sheet 4 (Portfolio Split):** `LoanStatus` as a pie chart of COUNT(`LoanID`).
-4. Create a new **Dashboard**, drag all 4 sheets onto it, add filters for `Grade` and `Purpose`.
-5. Publish to Tableau Public and copy the link into your resume/portfolio.
+## Dashboard
+An interactive Tableau dashboard was built on top of the cleaned dataset (`loan_data_clean.csv`), featuring:
+- KPI cards for total funded amount, total repayment, average interest rate, and average DTI
+- A charge-off (bad-rate) breakdown by loan grade
+- A monthly loan-funding trend line
+- A portfolio health (Good vs Bad loan) split, with filters for grade and loan purpose
+
+**Live dashboard:** _add your published Tableau Public link here_
 
 ## How to Reproduce the Python/SQL Analysis
 ```bash
